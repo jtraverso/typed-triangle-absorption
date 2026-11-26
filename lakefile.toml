@@ -1,7 +1,7 @@
 name = "typed_triangle_absorption"
 version = "1.0.0"
 requiresModuleSystem = true
-defaultTargets = ["Challenge", "Solution"]
+defaultTargets = ["DoubledEarsChallenge", "DoubledEarsSolution"]
 
 [[require]]
 name = "mathlib"

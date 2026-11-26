@@ -1,180 +1,95 @@
-version: "v0.4"
-
+version: v0.4
 project:
-  name: "Robust absorption for typed triangles"
-  description: >-
-    Typed triangle decomposition results from Paper II: a typical-host theorem
-    under three-step links for four-label families; its nearly complete and
-    balanced deductions with explicit type-weight hypotheses; a semidense
-    two-label mixed-triangle theorem; a computer-assisted typical-host theorem
-    for every admissible four-label family; and a terminal absorber obtained
-    from a bounded signed certificate and explicit physical hinge supply.
-    Divisibility includes global edge counts and local degree profiles.
-    The typical-host hypotheses are retained; the result is not asserted for
-    arbitrary divisible hosts. The repository contains the substantive proof
-    development, including the finite family census and conserved-family
-    constructions, with a small independent Mathlib-only Challenge.
+  name: Sharp bounds for typed triangle absorbers of doubled ears
+  description: Sharp lower bounds and equality cases for mixed-triangle absorbers of doubled ears,
+    with exact finite optima for two labelled paths and a subdivided claw.
   authors:
-    - "Juan Pablo Traverso Gianini"
-  license: "Apache-2.0"
+  - Juan Pablo Traverso Gianini
+  license: Apache-2.0
   responsible_maintainers:
-    - "Juan Pablo Traverso Gianini"
-
+  - Juan Pablo Traverso Gianini
 classification:
-  arxiv: ["math.CO"]
-  msc2020: ["05C70", "05C35", "05B05"]
-
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C70
+  - 05C35
 sources:
-  - title: "Triangle decompositions II: Robust absorption for typed triangles"
-    authors: ["Juan Pablo Traverso Gianini"]
-    id: "doi:10.5281/zenodo.23502224"
-    type: "preprint"
-    location: "Preprint 1.0, 20 October 2026; Theorems A–D, balanced consequence of B and Lemma SC"
-    relationship: "formalizes"
-    note: >-
-      Author's published preprint 1.0, DOI 10.5281/zenodo.23502224.
-      The repository is the
-      substantive source development. Priority of the combined statements
-      remains provisional.
-    license: "CC-BY-4.0"
-    author_endorsement: "participated"
-  - title: "The existence of designs II"
-    authors: ["Peter Keevash"]
-    id: "doi:10.48550/arXiv.1802.05900"
-    type: "preprint"
-    location: "arXiv:1802.05900, Theorem 3.1"
-    relationship: "background"
-    note: >-
-      The labelled decomposition framework motivates the graph-level
-      typical-host interface named KeevashTypedSpec. No equivalence with the
-      full labelled-complex hypotheses is claimed; the general theorem is
-      neither imported nor assumed.
-    license: "unknown"
-    author_endorsement: "not-contacted"
-  - title: "Refined Absorption: A New Proof of the Existence Conjecture"
-    authors: ["Michelle Delcourt", "Luke Postle"]
-    id: "doi:10.48550/arXiv.2402.17855"
-    type: "preprint"
-    location: "arXiv:2402.17855"
-    relationship: "background"
-    note: "Refined absorption and signed-certificate constructions."
-    license: "unknown"
-    author_endorsement: "not-contacted"
-  - title: "A Proof of Nash-Williams' Conjecture"
-    authors: ["Michelle Delcourt", "Luke Postle"]
-    id: "doi:10.48550/arXiv.2606.11178"
-    type: "preprint"
-    location: "arXiv:2606.11178, partitioned residual applications"
-    relationship: "background"
-    note: "Theorem 13.16 and the unpublished manuscript in reference 17 are not assumed."
-    license: "unknown"
-    author_endorsement: "not-contacted"
-  - title: "Clique decompositions of multipartite graphs and completion of Latin squares"
-    authors: ["Ben Barber", "Daniela Kühn", "Allan Lo", "Deryk Osthus", "Amelia Taylor"]
-    id: "doi:10.1016/j.jcta.2017.04.005"
-    type: "paper"
-    location: "Journal of Combinatorial Theory, Series A 151 (2017)"
-    relationship: "background"
-    note: "Earlier multipartite decomposition and completion results."
-    license: "unknown"
-    author_endorsement: "not-contacted"
-
+- title: Sharp bounds for typed triangle absorbers of doubled ears
+  authors:
+  - Juan Pablo Traverso Gianini
+  id: https://www.alphaxiv.org/abs/2611.typed-triangle-absorbers-doubled-ears
+  type: preprint
+  location: Preprint 1.0, sections 2 to 4 and Appendix A
+  relationship: formalizes
+  license: CC-BY-4.0
+  author_endorsement: participated
 related_formalizations:
-  - id: "https://github.com/jtraverso/nash-williams-lean/tree/aa032bb5dc35280aa1b30f327688c7592a9eb7c0"
-    relationship: "builds-on"
-    note: >-
-      Same-author Paper I port. Shared sources originate in the aligned
-      freezes. Its constructor-explicit module-visibility repair is reused;
-      its Nash-Williams theorem and compiled project objects are not imported.
-
+- id: PALOMAR-2026-10-23-000013
+  relationship: builds-on
+  note: Paper II provides the typed decomposition and signed-certificate framework.
 status:
-  scope: >-
-    Six compared statements: Theorems A–D, balanced consequence of B and
-    Lemma SC. A concerns four labels and three-step links; D concerns all
-    four-label families using every label with a forbidden partner for every
-    label. B and its balanced form retain the typical-host property as a
-    hypothesis. C retains its semidense and non-extremality assumptions.
-    Lemma SC retains actual physical hinge supply and two explicit budgets.
-    The Challenge uses source definitions rather than opaque definition holes.
+  scope: Eight statements. The universal bound counts centre-centre reserve edges. The equality criterion
+    assumes all host centre-ear edges belong to the source, all centre-centre edges belong to the
+    core, no ear-ear edges are available and the source has four edges per core edge. Transfer also
+    assumes a mixed-decomposable return set disjoint from the host. The finite optima are over the
+    explicitly specified labelled hosts.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
-
 automation:
   methods:
-    - method: "manual"
-      notes: "Mathematical direction, scope decisions and responsibility by the author."
-    - method: "agent"
-      models: ["Aristotle (Harmonic)", "Claude (Anthropic)", "ChatGPT/Codex (OpenAI)"]
-      framework: "Aristotle CLI and local coding assistants"
-      tool_setup: >-
-        AI systems contributed to exploring approaches, searching for
-        counterexamples, developing proofs, formalization, review and
-        manuscript preparation. Aristotle's role was not limited to
-        translating completed proofs. Codex prepared this isolated module
-        port, statement extraction and verification scripts.
-      prompting_notes: "Author-directed research and packaging instructions in Spanish."
-  notes: >-
-    Python generated finite candidate certificates. Lean proves their
-    coverage, uniqueness and use in universal statements; generated examples
-    alone are not treated as proofs. The frozen development has historical
-    clean-campaign evidence. This separate module-system port also completed
-    its own build and post-build checks on 21 October 2026: ALL CHECKS PASSED.
-    tools/final_build_evidence.json and tools/built_sources_manifest.json
-    identify the verified sources and logs, independently of the freeze.
-
+  - method: manual
+    notes: The author directed the research and takes responsibility for the manuscript and submission.
+  - method: agent
+    models:
+    - ChatGPT/Codex (OpenAI)
+    framework: OpenAI Codex
+    notes: Human+AI research and Lean formalization under the direction of the author. See the computational
+      tools statement in the preprint.
 fidelity:
-  divergences: >-
-    Vertex types are finite, with universe 0 where required by the original
-    theorem. Types are multisets of three labels. Edge-count vectors use
-    ordered label pairs, an injective re-encoding of the unordered counts.
-    The semidense interface uses ordered disagreement, twice unordered edit
-    distance. Hinge supply has exponent i - 4 for fixed four roots.
-    No decomposition result for arbitrary integrally divisible hosts is
-    claimed. No equivalence with Keevash's general labelled-complex
-    divisibility is claimed. The finite census is part of the proof of D,
-    not an assumed membership certificate in its statement.
-
+  divergences: The compared equality criterion uses shared edge incidences of two mixed packings.
+    The manuscript derives local permutations from these incidences. For the infinite family, Lean
+    checks the single subdivided claw. The gluing argument for arbitrary positive k is in section
+    4 of the manuscript.
 review:
-  status: "agent-reviewed"
-  reviewers: ["ChatGPT/Codex (OpenAI), acting for the author"]
-  notes: >-
-    Packaging review checked the frozen-source mapping, module headers,
-    source line limits, independent Challenge imports and the six source
-    statements. The independent Challenge/Solution build and strict local
-    comparison passed for all 1,514 local modules; fifteen declarations use
-    only standard Lean axioms. tools/BUILD_VERIFIED.md details the permitted
-    repairs and evidence. No independent
-    human review of this formalization is claimed. Palomar's own Comparator,
-    NanoDa verification and editorial review have not yet been requested.
-
+  status: agent-reviewed
+  reviewers:
+  - ChatGPT/Codex (OpenAI), acting for the author
+  notes: The eight targets correspond to the entries of Appendix A. Their implementations are taken
+    from the pinned proof supplement.
 alignment:
   statements:
-    - source: "Paper II, Theorem A"
-      lean: "PaddedGeneral.RealInverse.keevashTypedSpec_of_threeStepLinks"
-      module: "Challenge"
-      status: "proved"
-    - source: "Paper II, Theorem B"
-      lean: "PartitionedTriangleAbsorption.BlowupB.teoremaB_of_keevash"
-      module: "Challenge"
-      status: "proved"
-    - source: "Paper II, balanced consequence of Theorem B"
-      lean: "PartitionedTriangleAbsorption.BlowupB.teoremaB_balanced"
-      module: "Challenge"
-      status: "proved"
-    - source: "Paper II, Theorem C"
-      lean: "PartitionedTriangleAbsorption.BlowupB.F0Direct.theorem146_ordered"
-      module: "Challenge"
-      status: "proved"
-    - source: "Paper II, computer-assisted Theorem D"
-      lean: "PartitionedTriangleAbsorption.BlowupB.FiniteCensus.keevashTypedSpec_of_admissible"
-      module: "Challenge"
-      status: "proved"
-    - source: "Paper II, Lemma SC"
-      lean: "PartitionedTriangleAbsorption.BlowupB.LemmaSC.absorber_onePart"
-      module: "Challenge"
-      status: "proved"
-
-acknowledgements: >-
-  The Lean and Mathlib communities, and the mathematical work of Keevash,
-  Delcourt, Postle and the multipartite decomposition literature.
+  - source: Section 2, Theorem 1, core-sensitive bound
+    lean: PartitionedTriangleAbsorption.SignedCertificate.DoubledEarEquality.core_sensitive_bound
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 2, protected centres
+    lean: PartitionedTriangleAbsorption.SignedCertificate.DoubledEarEquality.protected_centres_bound
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 2, equality in incidence form
+    lean: PartitionedTriangleAbsorption.SignedCertificate.DoubledEarEquality.optimum_iff_routing_modes
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 2 and Appendix A, transfer with a mixed-decomposable return set
+    lean: PartitionedTriangleAbsorption.SignedCertificate.DoubledEarEquality.twoMode_of_routing_modes
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 3, first labelled path, optimum 18
+    lean: PartitionedTriangleAbsorption.SignedCertificate.TriangleFreeCore.minimum_path_absorber
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 3, second labelled path, optimum 21
+    lean: PartitionedTriangleAbsorption.SignedCertificate.LabelledPathMinimum.minimum_labelled_path_absorber
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 4, subdivided claw, optimum 36
+    lean: PartitionedTriangleAbsorption.SignedCertificate.SubdividedClawMinimum.minimum_subdivided_claw_absorber
+    module: DoubledEarsChallenge
+    status: proved
+  - source: Section 4, obstruction to partition into connected triples, single claw
+    lean: PartitionedTriangleAbsorption.SignedCertificate.SubdividedClawMinimum.no_connected_triple_partition
+    module: DoubledEarsChallenge
+    status: proved
+acknowledgements: The Lean and Mathlib communities.

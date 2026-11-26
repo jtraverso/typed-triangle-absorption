@@ -13,12 +13,12 @@ permissions:
 
 jobs:
   preflight:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c02bbeaed888df45c4e28c4e99dba540ad21552a
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@046554302064b2c83c2b924bea6db87fc5900c68
     with:
       repository: jtraverso/typed-triangle-absorption
       commit: ${{ inputs.commit }}
-      pipeline_commit: c02bbeaed888df45c4e28c4e99dba540ad21552a
-      request_id: typedtriabs1
+      pipeline_commit: 046554302064b2c83c2b924bea6db87fc5900c68
+      request_id: doubledears1
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path": "comparator.json", "authorization_relationship": "I am a responsible author or maintainer"}'
+      options: '{"comparator_config_path": "comparator.doubled-ears.json", "authorization_relationship": "I am a responsible author or maintainer"}'
