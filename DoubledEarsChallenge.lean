@@ -136,6 +136,9 @@ namespace PartitionedTriangleAbsorption.TypedApplicationLinks
 
 open Finset
 
+-- Fix the instance for the two labels used in the original type dictionary.
+@[local instance 2000] theorem F0._proof_1 : @NeZero Nat (@Zero.ofOfNat0 Nat (instOfNatNat (nat_lit 0))) (1 + 1) := @Nat.instNeZeroSucc 1
+
 def F0 : Finset (Multiset (Fin 2)) := {{0, 0, 1}, {0, 1, 1}}
 
 end PartitionedTriangleAbsorption.TypedApplicationLinks
